@@ -1,0 +1,7 @@
+{
+  "name": "siKDMP - Sistem Informasi Koperasi Desa Merah Putih",
+  "description": "A modern web application for managing the Desa Merah Putih Village Cooperative, including member management, savings, loans, and financial reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

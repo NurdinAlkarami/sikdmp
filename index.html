@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>siKDMP - Koperasi Desa Merah Putih</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'primary-light': '#E53935', // Merah
+              'secondary-light': '#F5F5F5', // Putih Keabuan
+              'accent-light': '#FFC107',
+              'text-light': '#212121',
+              'primary-dark': '#B71C1C', // Merah Tua
+              'secondary-dark': '#212121', // Abu-abu Gelap
+              'accent-dark': '#FFD600',
+              'text-dark': '#FAFAFA',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://aistudiocdn.com/react-image-crop@^11.0.6/ReactCrop.css">
+    <style>
+      @media print {
+        body {
+          -webkit-print-color-adjust: exact !important;
+          color-adjust: exact !important;
+        }
+        .print\:hidden {
+          display: none !important;
+        }
+        #root > div {
+          display: block !important;
+        }
+        aside, header, footer {
+          display: none !important;
+        }
+        main {
+          padding: 0 !important;
+          overflow: visible !important;
+        }
+        #member-list-print-area {
+          box-shadow: none !important;
+          border: none !important;
+        }
+        table {
+          width: 100% !important;
+          font-size: 10pt;
+        }
+        tr, td, th {
+          page-break-inside: avoid;
+        }
+        @page {
+          size: A4 portrait;
+          margin: 1.5cm;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1",
+    "qrcode.react": "https://aistudiocdn.com/qrcode.react@^4.2.0",
+    "react-image-crop": "https://aistudiocdn.com/react-image-crop@^11.0.6"
+  }
+}
+</script>
+</head>
+  <body class="bg-secondary-light dark:bg-secondary-dark">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
